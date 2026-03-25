@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>觉智启蒙英语 Unit 2: Stationery and Classroom Fixtures - 在线版</title>
+    <meta name="description" content="觉智启蒙英语一年级Unit 2：文具和教室设施 - 20个核心词汇学习，含发音动画">
+    <meta name="keywords" content="英语学习,儿童英语,文具词汇,教室设施,英语发音">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Nunito:wght@400;600;700;800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #8B5CF6;
+            --secondary-color: #A78BFA;
+            --accent-color: #FBBF24;
+            --success-color: #10B981;
+            --info-color: #3B82F6;
+            --warning-color: #F59E0B;
+            --bg-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --card-shadow: 0 10px 25px rgba(139, 92, 246, 0.15);
+        }
+
+        body {
+            font-family: 'Nunito', 'Comic Neue', sans-serif;
+            background: linear-gradient(135deg, #e0e7ff 0%, #c4b5fd 100%);
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        .page-container {
+            max-width: 210mm;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+        }
+
+        .page {
+            min-height: 297mm;
+            padding: 25mm 15mm;
+            position: relative;
+            background: linear-gradient(180deg, #ffffff 0%, #faf5ff 100%);
+        }
+
+        .page::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 200px;
+            background: var(--bg-gradient);
+            border-radius: 0 0 50% 50% / 0 0 30px 30px;
+            z-index: 0;
+        }
+
+        .page-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header h1 {
+            font-size: 2.8em;
+            font-weight: 800;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .header h2 {
+            font-size: 1.6em;
+            font-weight: 600;
+            opacity: 0.95;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 1.8em;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            padding: 15px;
+            background: linear-gradient(135deg, #f3e8ff 0%, #e9d5ff 100%);
+            border-radius: 15px;
+            border-left: 5px solid var(--primary-color);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title .emoji {
+            font-size: 1.4em;
+        }
+
+        .vocabulary-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .vocab-card {
+            background: linear-gradient(135deg, #ffffff 0%, #faf5ff 100%);
+            border-radius: 15px;
+            padding: 20px 15px;
+            text-align: center;
+            box-shadow: var(--card-shadow);
+            border: 3px solid transparent;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .vocab-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--primary-color);
+            border-radius: 15px 15px 0 0;
+        }
+
+        .vocab-card:hover {
+            transform: translateY(-5px) scale(1.03);
+            border-color: var(--secondary-color);
+            box-shadow: 0 15px 35px rgba(139, 92, 246, 0.25);
+        }
+
+        .vocab-card.playing {
+            animation: pulse-glow 0.6s ease-in-out;
+            border-color: var(--success-color);
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% {
+                box-shadow: 0 10px 25px rgba(139, 92, 246, 0.15);
+                transform: translateY(-5px) scale(1.03);
+            }
+            50% {
+                box-shadow: 0 15px 45px rgba(16, 185, 129, 0.4);
+                transform: translateY(-8px) scale(1.06);
+            }
+        }
+
+        .vocab-icon {
+            font-size: 3em;
+            margin-bottom: 12px;
+            display: block;
+            filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.1));
+            transition: transform 0.3s ease;
+        }
+
+        .vocab-card:hover .vocab-icon {
+            transform: scale(1.15);
+        }
+
+        .vocab-card.playing .vocab-icon {
+            animation: bounce 0.6s ease;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: scale(1.15) translateY(0); }
+            50% { transform: scale(1.15) translateY(-8px); }
+        }
+
+        .vocab-word {
+            font-size: 1.8em;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+            position: relative;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .vocab-card:hover .vocab-word {
+            color: var(--secondary-color);
+        }
+
+        .vocab-card.playing .vocab-word {
+            color: var(--success-color);
+            animation: word-glow 0.6s ease;
+        }
+
+        @keyframes word-glow {
+            0%, 100% { text-shadow: none; }
+            50% { text-shadow: 0 0 20px rgba(16, 185, 129, 0.6), 0 0 40px rgba(16, 185, 129, 0.4); }
+        }
+
+        .vocab-phonetic {
+            font-size: 0.95em;
+            color: #6B7280;
+            margin-bottom: 8px;
+            font-style: italic;
+            opacity: 0.8;
+            transition: all 0.3s ease;
+        }
+
+        .vocab-card:hover .vocab-phonetic {
+            opacity: 1;
+            color: var(--info-color);
+        }
+
+        .vocab-translation {
+            font-size: 1.1em;
+            color: #4B5563;
+            font-weight: 600;
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            padding: 5px 12px;
+            border-radius: 20px;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .vocab-card.playing .vocab-translation {
+            background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+            color: #065F46;
+            animation: translation-pop 0.3s ease;
+        }
+
+        @keyframes translation-pop {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .speaker-icon {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            width: 28px;
+            height: 28px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: white;
+            opacity: 0;
+            transform: scale(0.5);
+            transition: all 0.3s ease;
+            z-index: 10;
+        }
+
+        .vocab-card:hover .speaker-icon {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .vocab-card.playing .speaker-icon {
+            animation: speaker-pulse 0.6s ease infinite;
+            background: linear-gradient(135deg, var(--success-color) 0%, #059669 100%);
+        }
+
+        @keyframes speaker-pulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4); }
+            50% { transform: scale(1.15); box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+        }
+
+        .sound-wave {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            border-radius: 0 0 12px 12px;
+            overflow: hidden;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .vocab-card.playing .sound-wave {
+            opacity: 1;
+        }
+
+        .sound-wave::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+            animation: wave-move 0.6s ease-in-out;
+        }
+
+        @keyframes wave-move {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .click-hint {
+            position: absolute;
+            bottom: -25px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 0.8em;
+            color: var(--primary-color);
+            font-weight: 600;
+            opacity: 0;
+            white-space: nowrap;
+            transition: all 0.3s ease;
+            background: rgba(139, 92, 246, 0.1);
+            padding: 3px 10px;
+            border-radius: 10px;
+        }
+
+        .vocab-card:hover .click-hint {
+            opacity: 1;
+            bottom: -20px;
+        }
+
+        .dialogue-box {
+            background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 15px;
+            box-shadow: 0 5px 15px rgba(59, 130, 246, 0.15);
+            border-left: 5px solid var(--info-color);
+        }
+
+        .dialogue-person {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .person-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--info-color) 0%, #3B82F6 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8em;
+            color: white;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .person-b .person-avatar {
+            background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+        }
+
+        .dialogue-text {
+            flex: 1;
+        }
+
+        .dialogue-en {
+            font-size: 1.2em;
+            font-weight: 700;
+            color: #1F2937;
+            margin-bottom: 5px;
+        }
+
+        .dialogue-cn {
+            font-size: 1.05em;
+            color: #6B7280;
+        }
+
+.song-section {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-radius: 20px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border: 3px solid var(--accent-color);
+            position: relative;
+        }
+
+        /* 歌曲播放按钮样式 - 已移除，改用视频播放器 */
+
+        .song-lyrics.playing {
+            border: 2px solid #10B981;
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+        }
+
+        .song-lyrics .verse {
+            margin-bottom: 15px;
+            padding: 10px;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .song-lyrics .verse.active {
+            background: rgba(16, 185, 129, 0.2);
+            transform: scale(1.02);
+            font-weight: 600;
+        }
+
+        .song-play-hint {
+            text-align: center;
+            color: #92400E;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+            opacity: 0.8;
+            font-style: normal;
+        }
+
+        .song-play-hint .icon {
+            display: inline-block;
+            animation: pointer-bounce 1s ease infinite;
+        }
+
+        @keyframes pointer-bounce {
+            0%, 100% { transform: translateX(0); }
+            50% { transform: translateX(5px); }
+        }
+
+        .song-title {
+            font-size: 1.5em;
+            font-weight: 800;
+            color: #92400E;
+            margin-bottom: 20px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .song-lyrics {
+            font-size: 1.15em;
+            line-height: 2.2;
+            color: #78350F;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            font-style: italic;
+        }
+
+        .game-section {
+            background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+            border-radius: 20px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border: 3px solid var(--success-color);
+        }
+
+        .game-title {
+            font-size: 1.5em;
+            font-weight: 800;
+            color: #065F46;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .game-rules {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            font-size: 1.05em;
+            color: #374151;
+            line-height: 2;
+        }
+
+        .practice-section {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .tip-box {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 5px solid var(--warning-color);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: white;
+            background: var(--bg-gradient);
+            margin-top: 30px;
+            border-radius: 0 0 15px 15px;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            padding: 2px 8px;
+            border-radius: 5px;
+            font-weight: 700;
+        }
+
+        .color-red { color: #EF4444; }
+        .color-blue { color: #3B82F6; }
+        .color-yellow { color: #F59E0B; }
+
+        @media (max-width: 768px) {
+            .vocabulary-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+            .page {
+                padding: 20mm 10mm;
+            }
+            .header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-container">
+        <div class="page">
+            <div class="header">
+                <h1>✏️ Unit 2: Stationery and Classroom Fixtures</h1>
+                <h2>文具和教室设施</h2>
+            </div>
+
+            <div class="page-content">
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📚</span>
+                        <span>Part 1: Stationery Words (文具词汇)</span>
+                    </div>
+                    
+                    <div class="vocabulary-grid">
+                        <div class="vocab-card">
+                            <span class="vocab-icon">🖊️</span>
+                            <div class="vocab-word">pen</div>
+                            <div class="vocab-phonetic">/pen/</div>
+                            <div class="vocab-translation">钢笔</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">✏️</span>
+                            <div class="vocab-word">pencil</div>
+                            <div class="vocab-phonetic">/ˈpensl/</div>
+                            <div class="vocab-translation">铅笔</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">📏</span>
+                            <div class="vocab-word">ruler</div>
+                            <div class="vocab-phonetic">/ˈruːlə/</div>
+                            <div class="vocab-translation">尺子</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">🧽</span>
+                            <div class="vocab-word">eraser</div>
+                            <div class="vocab-phonetic">/ɪˈreɪzə/</div>
+                            <div class="vocab-translation">橡皮</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">📖</span>
+                            <div class="vocab-word">book</div>
+                            <div class="vocab-phonetic">/bʊk/</div>
+                            <div class="vocab-translation">书</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">🎒</span>
+                            <div class="vocab-word">bag</div>
+                            <div class="vocab-phonetic">/bæɡ/</div>
+                            <div class="vocab-translation">书包</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">✏️</span>
+                            <div class="vocab-word">pencil-box</div>
+                            <div class="vocab-phonetic">/ˈpenslbɒks/</div>
+                            <div class="vocab-translation">铅笔盒</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">🖍️</span>
+                            <div class="vocab-word">crayon</div>
+                            <div class="vocab-phonetic">/ˈkreɪən/</div>
+                            <div class="vocab-translation">蜡笔</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🎵</span>
+                        <span>Little Song: Hi, Everybody</span>
+                    </div>
+                    
+                    <div class="song-section">
+                        <div class="song-video-container">
+                            <iframe 
+                                src="//player.bilibili.com/player.html?bvid=BV1W3WezjEv8&page=1&high_quality=1&danmaku=0" 
+                                scrolling="no" 
+                                border="0" 
+                                frameborder="no" 
+                                framespacing="0" 
+                                allowfullscreen="true"
+                                width="100%"
+                                height="450">
+                            </iframe>
+                        </div>
+                        
+                        <div class="song-title">
+                            <span>🎤</span>
+                            <span>Hi, Everybody Song</span>
+                        </div>
+                        
+                        <div class="song-lyrics">
+                            <div class="verse">
+                                Hi, everybody. I have a pencil.<br>
+                                Can you help me put it in my bag?
+                            </div>
+                            <div class="verse">
+                                I have a pencil. What do you have?<br>
+                                I have a pencil. What do you have?<br>
+                                Put it in my bag.
+                            </div>
+                            <div class="verse">
+                                Look, I have a ruler. Let's put it in my bag.<br>
+                                I have a ruler, what do you have?<br>
+                                I have a ruler, what do you have?<br>
+                                Put it in my bag.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🏠</span>
+                        <span>Part 2: Classroom Fixtures (教室设施)</span>
+                    </div>
+                    
+                    <div class="vocabulary-grid">
+                        <div class="vocab-card">
+                            <span class="vocab-icon">🪑</span>
+                            <div class="vocab-word">desk</div>
+                            <div class="vocab-phonetic">/desk/</div>
+                            <div class="vocab-translation">桌子</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">💺</span>
+                            <div class="vocab-word">chair</div>
+                            <div class="vocab-phonetic">/tʃeə/</div>
+                            <div class="vocab-translation">椅子</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">🚪</span>
+                            <div class="vocab-word">door</div>
+                            <div class="vocab-phonetic">/dɔː/</div>
+                            <div class="vocab-translation">门</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">🪟</span>
+                            <div class="vocab-word">window</div>
+                            <div class="vocab-phonetic">/ˈwɪndəʊ/</div>
+                            <div class="vocab-translation">窗户</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">🖼️</span>
+                            <div class="vocab-word">blackboard</div>
+                            <div class="vocab-phonetic">/ˈblækbɔːd/</div>
+                            <div class="vocab-translation">黑板</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">💡</span>
+                            <div class="vocab-word">light</div>
+                            <div class="vocab-phonetic">/laɪt/</div>
+                            <div class="vocab-translation">灯</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">🪟</span>
+                            <div class="vocab-word">floor</div>
+                            <div class="vocab-phonetic">/flɔː/</div>
+                            <div class="vocab-translation">地板</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">🧱</span>
+                            <div class="vocab-word">wall</div>
+                            <div class="vocab-phonetic">/wɔːl/</div>
+                            <div class="vocab-translation">墙</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">🌀</span>
+                            <div class="vocab-word">fan</div>
+                            <div class="vocab-phonetic">/fæn/</div>
+                            <div class="vocab-translation">风扇</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">⏰</span>
+                            <div class="vocab-word">clock</div>
+                            <div class="vocab-phonetic">/klɒk/</div>
+                            <div class="vocab-translation">钟表</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">🗺️</span>
+                            <div class="vocab-word">map</div>
+                            <div class="vocab-phonetic">/mæp/</div>
+                            <div class="vocab-translation">地图</div>
+                        </div>
+                        <div class="vocab-card">
+                            <span class="vocab-icon">🖼️</span>
+                            <div class="vocab-word">picture</div>
+                            <div class="vocab-phonetic">/ˈpɪktʃə/</div>
+                            <div class="vocab-translation">图片/画</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💬</span>
+                        <span>Part 3: Key Dialogues (核心对话)</span>
+                    </div>
+                    
+                    <div class="dialogue-box">
+                        <div class="dialogue-person">
+                            <div class="person-avatar">A</div>
+                            <div class="dialogue-text">
+                                <div class="dialogue-en">What do you have?</div>
+                                <div class="dialogue-cn">你有什么？</div>
+                            </div>
+                        </div>
+                        <div class="dialogue-person person-b">
+                            <div class="person-avatar">B</div>
+                            <div class="dialogue-text">
+                                <div class="dialogue-en">I have <span class="highlight color-red">one red pencil</span>.</div>
+                                <div class="dialogue-cn">我有一支红色的铅笔。</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dialogue-box">
+                        <div class="dialogue-person">
+                            <div class="person-avatar">A</div>
+                            <div class="dialogue-text">
+                                <div class="dialogue-en">What do you have?</div>
+                                <div class="dialogue-cn">你有什么？</div>
+                            </div>
+                        </div>
+                        <div class="dialogue-person person-b">
+                            <div class="person-avatar">B</div>
+                            <div class="dialogue-text">
+                                <div class="dialogue-en">I have <span class="highlight color-blue">two blue pens</span>.</div>
+                                <div class="dialogue-cn">我有两支蓝色的钢笔。</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dialogue-box">
+                        <div class="dialogue-person">
+                            <div class="person-avatar">A</div>
+                            <div class="dialogue-text">
+                                <div class="dialogue-en">What do you have?</div>
+                                <div class="dialogue-cn">你有什么？</div>
+                            </div>
+                        </div>
+                        <div class="dialogue-person person-b">
+                            <div class="person-avatar">B</div>
+                            <div class="dialogue-text">
+                                <div class="dialogue-en">I have <span class="highlight color-yellow">three yellow rulers</span>.</div>
+                                <div class="dialogue-cn">我有三把黄色的尺子。</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🎯</span>
+                        <span>Part 4: Fun Game - Pass and Say</span>
+                    </div>
+                    
+                    <div class="game-section">
+                        <div class="game-title">
+                            <span>🎵</span>
+                            <span>Pass and Say (传一传，说一说)</span>
+                        </div>
+                        <div class="game-rules">
+                            <strong>游戏规则：</strong>
+                            <ol>
+                                <li><strong>坐成一圈</strong>：所有小朋友坐成一个圆圈。</li>
+                                <li><strong>音乐传递</strong>：音乐响起时，大家依次传递文具。</li>
+                                <li><strong>音乐停止</strong>：音乐停止时，拿到文具的小朋友站起来。</li>
+                                <li><strong>回答问题</strong>：老师提问："What do you have?"</li>
+                                <li><strong>给出答案</strong>：小朋友回答："I have a/an ______."</li>
+                                <li><strong>游戏继续</strong>：如果回答正确，游戏继续进行。</li>
+                                <li><strong>寻求帮助</strong>：如果回答错误或者不会回答，可以请其他小朋友帮忙。</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tip-box">
+                    <div class="tip-title">
+                        <span>💡</span>
+                        <span>Learning Tips (学习小贴士)</span>
+                    </div>
+                    <div class="tip-content">
+                        <p><strong>1. 点击单词卡片可以听发音！</strong></p>
+                        <p><strong>2. 注意冠词的使用：</strong></p>
+                        <p>• <span class="highlight">a pen</span> - 单数可数名词前用 a 或 an</p>
+                        <p>• <span class="highlight">two pens</span> - 复数名词后加 s</p>
+                        <p><strong>3. 颜色放在名词前面：</strong></p>
+                        <p>• <span class="highlight">a red pen</span> - 一支红色的钢笔</p>
+                        <p>• <span class="highlight">blue pens</span> - 蓝色的钢笔</p>
+                        <p><strong>4. 数字 + 颜色 + 名词：</strong></p>
+                        <p>• <span class="highlight">three yellow rulers</span> - 三把黄色的尺子</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="footer-text">
+                    🌟 Keep practicing every day! 每天坚持练习！🌟<br>
+                    © 2024 觉智启蒙英语 Unit 2
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const synth = window.speechSynthesis;
+        
+        const wordPronunciations = {
+            'pen': { phonetic: '/pen/', zh: '钢笔' },
+            'pencil': { phonetic: '/ˈpensl/', zh: '铅笔' },
+            'ruler': { phonetic: '/ˈruːlə/', zh: '尺子' },
+            'eraser': { phonetic: '/ɪˈreɪzə/', zh: '橡皮' },
+            'book': { phonetic: '/bʊk/', zh: '书' },
+            'bag': { phonetic: '/bæɡ/', zh: '书包' },
+            'pencil-box': { phonetic: '/ˈpenslbɒks/', zh: '铅笔盒' },
+            'crayon': { phonetic: '/ˈkreɪən/', zh: '蜡笔' },
+            'desk': { phonetic: '/desk/', zh: '桌子' },
+            'chair': { phonetic: '/tʃeə/', zh: '椅子' },
+            'door': { phonetic: '/dɔː/', zh: '门' },
+            'window': { phonetic: '/ˈwɪndəʊ/', zh: '窗户' },
+            'blackboard': { phonetic: '/ˈblækbɔːd/', zh: '黑板' },
+            'light': { phonetic: '/laɪt/', zh: '灯' },
+            'floor': { phonetic: '/flɔː/', zh: '地板' },
+            'wall': { phonetic: '/wɔːl/', zh: '墙' },
+            'fan': { phonetic: '/fæn/', zh: '风扇' },
+            'clock': { phonetic: '/klɒk/', zh: '钟表' },
+            'map': { phonetic: '/mæp/', zh: '地图' },
+            'picture': { phonetic: '/ˈpɪktʃə/', zh: '图片/画' }
+        };
+
+        function playWord(word, cardElement) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+
+            const utterance = new SpeechSynthesisUtterance(word);
+            utterance.lang = 'en-US';
+            utterance.rate = 0.8;
+            utterance.pitch = 1.1;
+            utterance.volume = 1;
+
+            cardElement.classList.add('playing');
+
+            utterance.onend = function() {
+                setTimeout(() => {
+                    cardElement.classList.remove('playing');
+                }, 200);
+            };
+
+            utterance.onerror = function() {
+                cardElement.classList.remove('playing');
+            };
+
+            synth.speak(utterance);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const vocabCards = document.querySelectorAll('.vocab-card');
+            
+            vocabCards.forEach(card => {
+                const wordElement = card.querySelector('.vocab-word');
+                if (!wordElement) return;
+
+                const word = wordElement.textContent.trim().toLowerCase();
+                const data = wordPronunciations[word];
+
+                if (data) {
+                    const speakerIcon = document.createElement('div');
+                    speakerIcon.className = 'speaker-icon';
+                    speakerIcon.innerHTML = '🔊';
+                    card.appendChild(speakerIcon);
+
+                    const soundWave = document.createElement('div');
+                    soundWave.className = 'sound-wave';
+                    card.appendChild(soundWave);
+
+                    const clickHint = document.createElement('div');
+                    clickHint.className = 'click-hint';
+                    clickHint.textContent = '点击播放发音';
+                    card.appendChild(clickHint);
+
+                    card.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        playWord(word, card);
+                    });
+
+                    card.setAttribute('tabindex', '0');
+                    card.setAttribute('role', 'button');
+                    card.setAttribute('aria-label', `播放 ${word} 的发音，${data.zh}`);
+
+                    card.addEventListener('keydown', function(e) {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            playWord(word, card);
+                        }
+                    });
+                }
+            });
+// 歌曲播放功能已移除，改用视频播放器
+        });
+    </script>
+</body>
+</html>
